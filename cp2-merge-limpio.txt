@@ -1,0 +1,7 @@
+git merge capitulo-1
+
+ronny@Ubu:~/Documents/actividad-6-3-merge-conflictos$ git log --oneline
+3d3e10f (HEAD -> main, capitulo-1) Añade línea para el capítulo 1
+756197e Crea historia inicial en main
+
+Un merge sin conflicto es cuando al combinar unas ramas combinando automaticamente sin compatibilidad.

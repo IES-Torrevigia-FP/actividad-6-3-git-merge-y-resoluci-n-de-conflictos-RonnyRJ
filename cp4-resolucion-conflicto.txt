@@ -1,0 +1,8 @@
+ronny@Ubu:~/Documents/actividad-6-3-merge-conflictos$ git log --oneline
+181f6ce (HEAD -> main) Resuelve conflicto en línea 2 combinando ambas versiones
+dcdb258 Modifica línea 2 en main
+b9773cd (version-alternativa) Modifica línea 2 en rama alternativa
+3d3e10f (capitulo-1) Añade línea para el capítulo 1
+756197e Crea historia inicial en main
+
+Primero se abre el archivo hsitoria.txt y se procede a eliminar los marcadores de conflicto y asi dejar una version final coherente, seguido se marca el conflicto como resuelto añadiendolo a staging, por ultimo de completa el merge con un commit y solo quedaria comprobarlo.

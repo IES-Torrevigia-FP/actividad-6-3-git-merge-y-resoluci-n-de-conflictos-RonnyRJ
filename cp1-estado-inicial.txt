@@ -1,0 +1,5 @@
+ronny@Ubu:~/Documents/actividad-6-3-merge-conflictos$ git branch
+* main
+
+ronny@Ubu:~/Documents/actividad-6-3-merge-conflictos$ git log --oneline
+756197e (HEAD -> main) Crea historia inicial en main

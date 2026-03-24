@@ -1,0 +1,3 @@
+git merge --abort
+
+Te salva cuando un merge se complica con conflictos y quieres cancelar todo para volver al estado anterior sin romper nada.
